@@ -16,7 +16,7 @@ Pi Coding Agent 的受控設定同步與工程驗證工具組。v0.3 為開發�
 
 ## 前置條件與開始使用
 
-Windows、Git、PowerShell 7，以及 manifest 固定的 Pi 1.6.1。Node.js 24 用於本機測試；.NET SDK 10.0.401 與 Microsoft Edge 用於相應範例/整合 fixture。專案腳本不會升級 Pi。
+Windows、Git、PowerShell 7，以及 manifest 固定的 Pi 1.7.0。Node.js 24 用於本機測試；.NET SDK 10.0.401 與 Microsoft Edge 用於相應範例/整合 fixture。專案腳本不會升級 Pi。
 
 在 Repository 根目錄先預覽套用計畫：
 

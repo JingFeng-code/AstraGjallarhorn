@@ -5,7 +5,7 @@
 ## 版本與需求
 
 - Windows、Git、PowerShell 7。
-- Pi 固定為 manifests/packages.json 中的 1.6.1。同步腳本不會安裝或升級 Pi。
+- Pi 固定為 manifests/packages.json 中的 1.7.0。同步腳本不會安裝或升級 Pi。
 - Node.js 24 用於測試與驗證腳本；.NET SDK 10.0.401 用於 .NET 範例；Microsoft Edge 用於瀏覽器 fixture。
 - 只在隔離工作區使用合成資料。不要以真實帳戶、公司資料或正式資料庫執行範例。
 
@@ -83,7 +83,7 @@ This manual applies to the v0.3 development preview; see GitHub Releases for pub
 ### Version and prerequisites
 
 - Windows, Git, and PowerShell 7.
-- Pi is pinned to 1.6.1 in manifests/packages.json. Sync scripts do not install or upgrade Pi.
+- Pi is pinned to 1.7.0 in manifests/packages.json. Sync scripts do not install or upgrade Pi.
 - Node.js 24 is used for tests and verification scripts; .NET SDK 10.0.401 is used for the .NET example; Microsoft Edge is used by the browser fixture.
 - Use synthetic data in an isolated workspace. Do not run examples against real accounts, company data, or production databases.
 

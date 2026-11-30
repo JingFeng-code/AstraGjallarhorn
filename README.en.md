@@ -16,7 +16,7 @@ Controlled configuration synchronization and engineering verification tooling fo
 
 ## Requirements and quick start
 
-Windows, Git, PowerShell 7, and Pi 1.6.1 as pinned in the manifest. Node.js 24 is used by local tests; .NET SDK 10.0.401 and Microsoft Edge are needed for the matching examples and full-stack fixture. Project scripts do not upgrade Pi.
+Windows, Git, PowerShell 7, and Pi 1.7.0 as pinned in the manifest. Node.js 24 is used by local tests; .NET SDK 10.0.401 and Microsoft Edge are needed for the matching examples and full-stack fixture. Project scripts do not upgrade Pi.
 
 From the repository root, preview the apply plan:
 
