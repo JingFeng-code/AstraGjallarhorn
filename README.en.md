@@ -2,7 +2,7 @@
 
 [繁體中文](README.md) | English
 
-Controlled configuration synchronization and engineering verification tooling for Pi Coding Agent. v0.3 is a development preview; this integration candidate was pushed for review in PR #6 and has not been merged into main or released. See GitHub Releases for published versions.
+Controlled configuration synchronization and engineering verification tooling for Pi Coding Agent. v0.3 is a development preview; the safety fixes were merged into main through [PR #7](https://github.com/JingFeng-code/AstraGjallarhorn/pull/7), and all three [SQL/.NET/Vue CI jobs](https://github.com/JingFeng-code/AstraGjallarhorn/actions/runs/46074086722) passed for the pinned candidate. This does not mean a formal release has been published; see GitHub Releases for published versions.
 
 ## Features
 

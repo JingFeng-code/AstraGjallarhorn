@@ -2,7 +2,7 @@
 
 [English](README.en.md) | 繁體中文
 
-Pi Coding Agent 的受控設定同步與工程驗證工具組。v0.3 為開發預覽；本次整合候選已推送供 PR #6 審閱，尚未合併至 main 或正式發布；正式發布版本以 GitHub Releases 為準。
+Pi Coding Agent 的受控設定同步與工程驗證工具組。v0.3 為開發預覽；安全修正已透過 [PR #7](https://github.com/JingFeng-code/AstraGjallarhorn/pull/7) 合併至 main，固定候選的 [SQL／.NET／Vue CI](https://github.com/JingFeng-code/AstraGjallarhorn/actions/runs/46074086722) 全數通過。這不代表已正式發布；發布版本以 GitHub Releases 為準。
 
 ## 功能
 
